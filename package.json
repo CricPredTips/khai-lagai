@@ -1,0 +1,16 @@
+{
+  "name": "khai-lagai",
+  "version": "1.0.0",
+  "description": "The maths of khai and lagai (lay and back) for cricket betting: rates, liability, green book, rupee formatting. No dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["cricket", "khai", "lagai", "back", "lay", "green-book", "odds", "india", "grok"],
+  "homepage": "https://cricketprediction.com/tools/khai-lagai-calculator",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
